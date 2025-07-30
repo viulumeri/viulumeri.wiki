@@ -1,0 +1,11 @@
+# Dev Setup
+
+Projektin juuressa `npm install`.
+
+Luo juureen _.env-example_ mukainen _.env_ tiedosto.
+
+MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose down`.
+
+Serveri käynnistyy komennolla `npm run dev --workspace=server`.
+
+Client käynnistyy komennolla `npm run dev --workspace=client`.
