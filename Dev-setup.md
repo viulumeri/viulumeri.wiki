@@ -4,6 +4,8 @@ Projektin juuressa `npm install`.
 
 Luo juureen _.env-example_ mukainen _.env_ tiedosto.
 
+Luo juureen kansio _data/_.
+
 Avaa kolme terminaalia (edelleen projektin juuressa kaikki).
 
 MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose down`.
