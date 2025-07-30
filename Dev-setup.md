@@ -6,6 +6,8 @@ Luo juureen _.env-example_ mukainen _.env_ tiedosto.
 
 Luo juureen kansio _data/_.
 
+eli:
+
 ```bash
 npm install
 mkdir data
