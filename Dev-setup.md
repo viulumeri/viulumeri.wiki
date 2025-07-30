@@ -2,7 +2,7 @@
 
 Projektin juuressa `npm install`.
 
-Luo juureen _.env-example_ mukainen _.env_ tiedosto.
+Luo juureen _.env-example_ mukainen _.env_ tiedosto ja aseta tarvittavat muuttujat. Better authille voi generoida arvon [täällä](https://www.better-auth.com/docs/installation) (kohta 2 - generate secret).
 
 Luo juureen kansio _data/_.
 
