@@ -1,4 +1,17 @@
-# Jasse total: 8h 30min
+# Jasse total: 19h 00min
+
+## ke 30.7 10h 30min
+
+### 8-18.30
+
+- MVP:n rakentelua
+- Better Authiin tutustumista + conffaus
+- MongoDB Compass
+- SignUp toiminnallisuus frontiin
+- SignUp backiin
+- SignUp kantaan asti, eli e2e baby!
+- Tanstack Query frontiin
+- useField custom hook frontiin
 
 ## ti 29.7 8h 30min
 
