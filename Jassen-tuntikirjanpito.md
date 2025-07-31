@@ -1,4 +1,14 @@
-# Jasse total: 19h 00min
+# Jasse total: 24h 30min
+
+## to 31.7 5h 30 min
+
+### 9-14
+
+- UI:n suunnittelua, Figmaa ja käytön simulointia.
+
+### 20.30-21.00
+
+- DB skeeman suunnittelua. 
 
 ## ke 30.7 10h 30min
 
