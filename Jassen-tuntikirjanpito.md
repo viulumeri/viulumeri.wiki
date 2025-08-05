@@ -1,10 +1,14 @@
-# Jasse total: 36h 30min
+# Jasse total: 38h 30min
 
-## ti 5.8 6h
+## ti 5.8 8h
 
 ### 10-16
 
 - Kirjautuminen e2e + alustavaa navigointia + DB-skeeman suunnittelua/dokumentointi
+
+### 18:30-20:30
+
+- domainin vuokraus, serverin vuokraus + alustavaa konffausta. Resendiin tutustumista. Olisi kiva saada Email-vahvistus toimimaan asap.
 
 ## ma 4.8 6h
 
