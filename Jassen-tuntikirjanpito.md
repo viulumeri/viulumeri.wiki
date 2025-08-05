@@ -1,4 +1,16 @@
-# Jasse total: 24h 30min
+# Jasse total: 36h 30min
+
+## ti 5.8 6h
+
+### 10-16
+
+- Kirjautuminen e2e + alustavaa navigointia + DB-skeeman suunnittelua/dokumentointi
+
+## ma 4.8 6h
+
+### 9-15
+
+- UI:n suunnittelua, Figmaa. Player-näkymä, läksy-näkymä.
 
 ## to 31.7 5h 30 min
 
