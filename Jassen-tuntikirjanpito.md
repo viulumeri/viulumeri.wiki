@@ -1,4 +1,20 @@
-# Jasse total: 38h 30min
+# Jasse total: 54h 30min
+
+## pe 8.8 6h
+
+- UI designia Figmassa
+- Oppilas/Opettaja skeeman rakentelu
+- Oppilas/Opettaja valinta uuden käyttäjän luomiseen
+- mm. databaseHook Better Authiin, paljon pientä nyperrystä että sai toimimaan.
+
+## to 7.8 4h
+
+- Resendin konffausta, email verifikaatio käyttäjän luontiin
+
+## ke 6.8 6h
+
+- UI designia
+- Domain osoittamaan serverille
 
 ## ti 5.8 8h
 
