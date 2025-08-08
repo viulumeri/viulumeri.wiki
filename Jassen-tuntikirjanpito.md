@@ -6,6 +6,7 @@
 - Oppilas/Opettaja skeeman rakentelu
 - Oppilas/Opettaja valinta uuden käyttäjän luomiseen
 - mm. databaseHook Better Authiin, paljon pientä nyperrystä että sai toimimaan.
+- Alustava API-dokumentaatio
 
 ## to 7.8 4h
 
