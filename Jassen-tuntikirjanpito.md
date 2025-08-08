@@ -2,6 +2,7 @@
 
 ## pe 8.8 6h
 
+### 9-13.30 & 18-23 (hajanaisesti)
 - UI designia Figmassa
 - Oppilas/Opettaja skeeman rakentelu
 - Oppilas/Opettaja valinta uuden käyttäjän luomiseen
@@ -10,9 +11,13 @@
 
 ## to 7.8 4h
 
+### 10-14
+
 - Resendin konffausta, email verifikaatio käyttäjän luontiin
 
 ## ke 6.8 6h
+
+### 9-15
 
 - UI designia
 - Domain osoittamaan serverille
