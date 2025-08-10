@@ -1,4 +1,16 @@
-# Jasse total: 54h 30min
+# Jasse total: 63h 30min
+
+## su 10.8 6h
+
+- MusicServicen ja bäkkärin säätöä mp3:sten osalta
+- Route biiseille
+- Fronttiin alustava biisilista
+- Fronttiin alustava MusicPlayer
+- Tällä hetkellä siis kirjautuminen toimii sähköpostivahvistuksineen e2e, samoin MusicPlayer toimii e2d. Erittäin jees. Teknistä velkaa on kyllä aika paljon, mutta harkitusti.
+
+## la 9.8 3h
+
+- MusicServicen suunnittelua ja toteutusta bäkkäriin.
 
 ## pe 8.8 6h
 
