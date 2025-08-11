@@ -18,7 +18,7 @@ cp server/.env-example server/.env
 
 Avaa kolme terminaalia (edelleen projektin juuressa kaikki).
 
-MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose down`.
+MongoDB käynnistyy komennolla `docker compose up -D` ja sammuu `docker compose down`.
 
 Serveri käynnistyy komennolla `npm run dev --workspace=server`.
 
