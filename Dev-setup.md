@@ -1,5 +1,7 @@
 # Dev Setup
 
+## Hommat tulille
+
 Projektin juuressa `npm install`.
 
 Luo juureen _.env-example_ mukainen _.env_ tiedosto ja aseta tarvittavat muuttujat. Better authille voi generoida arvon [täällä](https://www.better-auth.com/docs/installation) (kohta 2 - generate secret).
@@ -21,3 +23,14 @@ MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose 
 Serveri käynnistyy komennolla `npm run dev --workspace=server`.
 
 Client käynnistyy komennolla `npm run dev --workspace=client`.
+
+
+## Tietokannan nollaus
+
+Sammuta serveri ja MongoDB-kontti.
+
+Juuressa poista/tyhjennä data-kansio esim:
+```bash
+rm -rf data
+mkdir data
+```
