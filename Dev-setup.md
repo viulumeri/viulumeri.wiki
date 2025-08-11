@@ -4,7 +4,7 @@
 
 Projektin juuressa `npm install`.
 
-Luo juureen _.env-example_ mukainen _.env_ tiedosto ja aseta tarvittavat muuttujat. Better authille voi generoida arvon [täällä](https://www.better-auth.com/docs/installation) (kohta 2 - generate secret).
+Luo `server/`-kansioon _.env-example_ mukainen _.env_ tiedosto ja aseta tarvittavat muuttujat. Better authille voi generoida arvon [täällä](https://www.better-auth.com/docs/installation) (kohta 2 - generate secret).
 
 Luo juureen kansio _data/_.
 
@@ -13,7 +13,7 @@ eli:
 ```bash
 npm install
 mkdir data
-cp .env-example .env
+cp server/.env-example server/.env
 ```
 
 Avaa kolme terminaalia (edelleen projektin juuressa kaikki).
