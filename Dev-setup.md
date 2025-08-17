@@ -34,3 +34,7 @@ Juuressa poista/tyhjennä data-kansio esim:
 rm -rf data
 mkdir data
 ```
+
+## Deviin pushaus
+
+Aja juuressa `npm run healthcheck`, sen pitäisi huomata TS-errorit.
