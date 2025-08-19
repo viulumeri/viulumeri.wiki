@@ -1,4 +1,35 @@
-# Jasse total: 63h 30min
+# Jasse total: 85h 0min
+
+## pe 15.8 4h
+- Koodikatselmus, Iida oli tehnyt Oppilaan ja Opettajan linkkausta aika pitkälle.
+- Docker-katselmus
+
+
+## to 14.8 5h 30 min
+
+- Kubernetesia:
+- https setuppia
+- sertifikaatteja
+- GitOpsiin tutustumista
+
+
+## ke 13.8 4h
+
+- Turha päivä.. Tutustuin aiheeseen ja konffailin PWA-setuppia Viteen, koska haluaisin kiertää puhelimen _silent_-moden, mutta turhaan. Nuketin working treen.
+- No ei silleen turha päivä, että täytyy ehkä kuitenkin tehdä tuo PWA. Ei olis pitänyt tuhota päivän saldoa..
+- Illalla aloin väkertelemään Kubernetes-setuppia
+
+## ti 12.8 2h
+
+- Asiakastapaaminen
+- UI aiheutti ihastusta
+
+## ma 11.8 6h
+
+### 9-15
+
+- Koodikatselmus Iidan kanssa
+- Oppilaan ja Opettajan linkkauksen suunnittelua
 
 ## su 10.8 6h
 
