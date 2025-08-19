@@ -1,4 +1,4 @@
-# Jasse total: 100h 0min
+# Jasse total: 102h 0min
 
 ## ti 19.8 7h
 
