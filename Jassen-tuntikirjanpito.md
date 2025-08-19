@@ -1,8 +1,37 @@
-# Jasse total: 85h 0min
+# Jasse total: 100h 0min
+
+## ti 19.8 7h
+
+### 10-14
+- Tailwindin asentelua ja siihen tutustumista Iidan kanssa
+- Frontin komponenttirakenteen suunnittelua Figman designin perusteella
+
+### 18-21
+- API endpointsien uudelleensuunnittelua.
+- Backendin refaktorointia ja pari uutta routea kotitehtäville
+
+## su 17.8 8h
+- Hommat tulille!
+- Secrets scriptin tekoa
+- Dockerfilen fiksaamista
+- Healthcheck-scripti TypeScript erroreiden metsästykseen
+- Filejen siirtoa serverille (manifests, scripts, audio)
+- Ngingx -> Traefik
+- Hirveä määrä debuggaamista
+- Dokumentointia
+- Päivän päätteeksi: staging.viulumeri.fi toimii
+
+## la 16.8 2h
+
+- Kubernetesia eteenpäin
+- k3s serverille
+- Secrettien dokumentointia ja suunnittelua
+- ArgoCD asentelua
 
 ## pe 15.8 4h
 - Koodikatselmus, Iida oli tehnyt Oppilaan ja Opettajan linkkausta aika pitkälle.
 - Docker-katselmus
+- Ensimmäiset manifestit
 
 
 ## to 14.8 5h 30 min
@@ -17,7 +46,7 @@
 
 - Turha päivä.. Tutustuin aiheeseen ja konffailin PWA-setuppia Viteen, koska haluaisin kiertää puhelimen _silent_-moden, mutta turhaan. Nuketin working treen.
 - No ei silleen turha päivä, että täytyy ehkä kuitenkin tehdä tuo PWA. Ei olis pitänyt tuhota päivän saldoa..
-- Illalla aloin väkertelemään Kubernetes-setuppia
+- Illalla aloin suunnittelemaan Kubernetes-setuppia
 
 ## ti 12.8 2h
 
