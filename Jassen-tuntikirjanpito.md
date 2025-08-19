@@ -30,6 +30,7 @@
 
 - Koodikatselmus Iidan kanssa
 - Oppilaan ja Opettajan linkkauksen suunnittelua
+- Dockerfile
 
 ## su 10.8 6h
 
