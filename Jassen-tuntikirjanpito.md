@@ -1,4 +1,20 @@
-# Jasse total: 102h 0min
+# Jasse total: 112h 0min
+
+## to 21.8 6h
+
+### 8-12
+
+- Backend nyt hyvin suunniteltu ja riittävän johdonmukainen
+- Frontendin hookit ja servicet korjattu
+- Refaktoroin fronttia selkeämmäksi
+
+### 18-20
+
+- Testisetupin rakentelua, aika paljon piti miettiä miten Better Authin kanssa testaillaan, mutta päädyin simppeliin ja ehkä hyvään ratkaisuun
+
+## ke 20.8 4h
+
+- Backendin API-pisteiden ees taas vääntämistä. Tein ensin kaikista RESTful, sitten kaikista Session-based, jonka jälkeen olin niin solmussa, että nuketin koko branchin ja päätin kokeilla huomenna uudestaan, tosin viisaampana.
 
 ## ti 19.8 7h
 
