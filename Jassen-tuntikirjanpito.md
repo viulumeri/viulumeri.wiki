@@ -1,4 +1,33 @@
-# Jasse total: 112h 0min
+# Jasse total: 137h 0min
+
+## to 28.8
+
+- Opettajan poisto oppilaan asetuksiin
+
+## ti 26.8 6h
+- Kotitehtävän poisto ja päivitys e2e
+- Alustava Asetukset sivu
+- Asetuksiin salasanan päivitys
+- Login-sivulle 'Unohdin salasanani' toiminnallisuus + Better Authin konffailua
+
+## ma 25.8 10h
+
+- Testisetupin kanssa taistelua, tein about kaiken uusiksi.
+- GitHub actions testeille ja healthcheckille
+- API Song Progressille. Voi hallinnoida soitettujen kappaleiden listoja.
+
+
+## la 23.8 4h
+
+- Testisetupin konfigurointia. Better Auth aiheutti päänvaivaa.
+- 1. versio TestHelperistä
+
+## pe 22.8 5h
+
+### 10-15
+
+- Suunniteltiin äpin kuvitusta ja teknistä toteutusta. Päädyttiin vapaasti käytettäviin maisemamaalauksiin ja linkki metadataan.
+- Konffasin serveriä ja kubectl asetuksia, että sain Lens:n toimimaan etänä
 
 ## to 21.8 6h
 
