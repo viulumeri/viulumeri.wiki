@@ -1,8 +1,14 @@
-# Jasse total: 137h 0min
+# Jasse total: 148h 0min
 
-## to 28.8
+## pe 29.8 4h
+- Frontin koodikatselmointi Iidan kanssa + palaveria
+- biisikohtaisten kuvien valinta
+
+## to 28.8 7h
 
 - Opettajan poisto oppilaan asetuksiin
+- Korjasin serverillä olevaa path-issueta, nyt näkyy stagingissakin biisit
+- Docker build/push + GitOps konffailua, näyttäisi toimivan!
 
 ## ti 26.8 6h
 - Kotitehtävän poisto ja päivitys e2e
