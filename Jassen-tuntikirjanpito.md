@@ -1,4 +1,11 @@
-# Jasse total: 148h 0min
+# Jasse total: 151h 0min
+
+## to 4.9 3h
+- PWA vite setup takaisin
+- selaimen cache käyttöön mp3:lle ja kuville
+- kaikki 40 biisiä nyt filesystem DB:ssä + päivitin kaikkien metadatat. Puuh.
+- Bugfix: Frontissa oli session hookista unohtunut isPending muutamasta paikkaa, joka mm. loggasi ulos reloadatessa.
+- Englanninkielisiä juttuja suomennettu
 
 ## pe 29.8 4h
 - Frontin koodikatselmointi Iidan kanssa + palaveria
