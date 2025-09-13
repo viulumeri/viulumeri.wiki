@@ -1,4 +1,20 @@
-# Jasse total: 151h 0min
+# Jasse total: 162h 0min
+
+## la 13.9 4h
+- Login bugin fixaus
+- Oppilaan hallinta fronttiin
+- Selvittelin miksi music playerin kuvat ei näy. Syy: localhost on blokattu met:n apiin. Tuotannossa pitäisi siis näkyä kuvat, mutta ei devatessa. Pohdiskelin tähän eri ratkaisuita hyvän tovin.
+- Vielä pitäisi tehdä ainakin: QR-koodi, Music Playerin kaikki toiminnallisuus, fixata scripti joka päivittää mp3:t ja metadatat palvelimella. On tässä vielä hommaa.
+
+## pe 12.9 2h
+- Toivottavasti viimeinen puuttuva route, eli opiskelijan poistaminen opettajan listasta
+- Sille alustavia testejä
+- ja fronttiin hookki
+- pientä fiksailua siellä täällä
+
+## to 11.9 5h
+- Bäkkärin testejä
+- Pari puuttuvaa routea
 
 ## to 4.9 3h
 - PWA vite setup takaisin
