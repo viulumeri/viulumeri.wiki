@@ -1,4 +1,21 @@
-# Jasse total: 162h 0min
+# Jasse total: 173h 0min
+
+## ma 15.9 8h
+
+- MusicPlayerin rakentelua ja tonejs:n opettelua
+- Looppi päälle pois
+- Melodiaraita päälle pois
+- Aika/positiodataa ulos transportista.
+- useRef olikin uusi mainio tuttavuus. Vai oliko sitä FS-kurssilla.. Ehkä olin vaan unohtanut.
+- Hidastusalgoritmin implementoin myös (tonejs granularPlayer siis), mutta se oli niin kökkö, että täytyy tehdä manuaalisesti 80% versiot mp3:sta.
+- Viksailin koodia ja API endpointsia harkkatempoisilla mp3:lle. Täytyy niitä alkaa väkertelemään tässä myös..
+
+
+## su 14.9 3h
+
+- Päivitin kuvien linkit ja poistin kuvien cacheamisen, joka aiheutti harmaita hiuksia.
+- Tutkailin ja testailin Iidan puskemaa fronttia, hyvää duunia!
+- Aloin rakennella MusicPlayeria
 
 ## la 13.9 4h
 - Login bugin fixaus
