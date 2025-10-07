@@ -6,13 +6,10 @@ Projektin juuressa `npm install`.
 
 Luo `server/`-kansioon _.env-example_ mukainen _.env_ tiedosto ja aseta tarvittavat muuttujat. Better authille voi generoida arvon [täällä](https://www.better-auth.com/docs/installation) (kohta 2 - generate secret).
 
-Luo juureen kansio _data/_.
-
 eli:
 
 ```bash
 npm install
-mkdir data
 cp server/.env-example server/.env
 ```
 
@@ -27,13 +24,11 @@ Client käynnistyy komennolla `npm run dev --workspace=client`.
 
 ## Tietokannan nollaus
 
-Sammuta serveri ja MongoDB-kontti.
+Sammuta serveri ja MongoDB-kontti `docker compose down` tai ctrl+c.
 
-Juuressa poista/tyhjennä data-kansio esim:
-```bash
-rm -rf data
-mkdir data
-```
+Poista dockerista volume _viulumeri_mongodb_data_.
+
+Käynnistä hommat uusiksi.
 
 ## Deviin pushaus
 
