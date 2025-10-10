@@ -1,4 +1,9 @@
-# Jasse total: 173h 0min
+# Jasse total: 175h 0min
+
+## pe 10.10 2h
+- Demoon valmistautumista
+- UI:n rakentelua
+- SignUp bugin metsästystä
 
 ## ma 15.9 8h
 
