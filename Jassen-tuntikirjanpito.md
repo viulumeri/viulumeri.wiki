@@ -4,6 +4,7 @@
 - Demoon valmistautumista
 - UI:n rakentelua
 - SignUp bugin metsästystä
+- Oikeasti jotain 30+ tuntia, mutta en pitänyt 175 yli kirjaa. Committeja kyllä löytyy.
 
 ## ma 15.9 8h
 
