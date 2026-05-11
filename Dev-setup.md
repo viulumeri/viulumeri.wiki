@@ -31,3 +31,8 @@ Käynnistä hommat uusiksi.
 ## Deviin pushaus
 
 Aja juuressa `npm run healthcheck`, sen pitäisi huomata TS-errorit. (Tämä vois olla tulevaisuudessa automatisoitu pre-push hook).
+
+## Hyödyllisiä softia
+
+### MongoDB compass
+Voi tutkailla lokaalin tietokannan sisältöä kivemmalla UI:lla.
