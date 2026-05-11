@@ -15,3 +15,12 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 3. Puheenjohtajan rooli asiakastapaamisessa
 4. Kommunikoi asiakkaan kanssa
 5. Katsoo, että asiat etenevät
+
+## Definiton of Done (DoD)
+* Testit tehtynä ja menee läpi
+    - End-to-end -testit
+* Hyväksymiskriteerit täytetty
+* Vaatimukset on analysoitu ja suunniteltu (määritelty)
+* Integroitu
+* Koodi pushattu Mainiin
+* Koodaus täytettävä koodauskäytänteet
