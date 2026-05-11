@@ -31,3 +31,5 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Nimet suurilla kirjaimilla, sanat yhdessä
 * Lint tulos yli 7
 * Main push vaatii 2 tarkistajaa
+* Kommentit monimutkaisiin funktioihin
+* Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
