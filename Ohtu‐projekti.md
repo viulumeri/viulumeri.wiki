@@ -1,5 +1,6 @@
 
 # Ryhmän käytänteet
+
 ## Tapaamiset
 Maanantai ja Keskiviikko IRL: Klo 12
 
@@ -8,7 +9,7 @@ Maanantai ja Keskiviikko IRL: Klo 12
 Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 
 
-## SCRUM MASTER TEHTÄVÄT
+## Scrum Masterin tehtävät
 1. Dailien vetäminen
 2. Sprint ja product backlogien tarkistaminen
 3. Puheenjohtajan rooli asiakastapaamisessa
