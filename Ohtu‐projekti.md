@@ -23,4 +23,4 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Vaatimukset on analysoitu ja suunniteltu (määritelty)
 * Integroitu
 * Koodi pushattu Mainiin
-* Koodaus täytettävä koodauskäytänteet
+* Koodaus täytettävä sovitut koodauskäytänteet
