@@ -24,3 +24,10 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Integroitu
 * Koodi pushattu Mainiin
 * Koodaus täytettävä sovitut koodauskäytänteet
+
+# Koodikäytänteet
+
+* Koodi englanniksi
+* Nimet suurilla kirjaimilla, sanat yhdessä
+* Lint tulos yli 7
+* Main push vaatii 2 tarkistajaa
