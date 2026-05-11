@@ -24,7 +24,7 @@ Client käynnistyy komennolla `npm run dev --workspace=client`.
 
 ## Tietokannan nollaus
 
-`docker compose down -v´ (poistaa volumet)
+`docker compose down -v` (poistaa volumet)
 
 Käynnistä hommat uusiksi.
 
