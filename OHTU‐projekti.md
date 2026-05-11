@@ -1,5 +1,5 @@
 
-# Ryhmän käytäneet
+# Ryhmän käytänteet
 ## Tapaamiset
 Maanantai ja Keskiviikko IRL: Klo 12
 
