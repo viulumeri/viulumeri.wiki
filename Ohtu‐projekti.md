@@ -30,6 +30,8 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Koodi englanniksi
 * Nimet suurilla kirjaimilla, sanat yhdessä
 * Lint tulos yli 7
+* Käytetään feature brancheja, eikä pushata suoraan mainiin
+* Pushataan mainiin heti kun on tuotantovalmista koodia
 * Main push vaatii 2 tarkistajaa
 * Kommentit monimutkaisiin funktioihin
 * Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
