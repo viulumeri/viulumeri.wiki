@@ -27,7 +27,7 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 
 # Koodikäytänteet
 
-* Koodi englanniksi
+* Koodi ja kommentit englanniksi
 * Nimet suurilla kirjaimilla, sanat yhdessä
 * Lint tulos yli 7
 * Käytetään feature brancheja, eikä pushata suoraan mainiin
