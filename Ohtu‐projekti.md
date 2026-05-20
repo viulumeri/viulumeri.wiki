@@ -31,7 +31,7 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Nimet suurilla kirjaimilla, sanat yhdessä
 * Lint tulos yli 7
 * Käytetään feature brancheja, eikä pushata suoraan mainiin
-* Pushataan mainiin heti kun on tuotantovalmista koodia
+* Pushataan user story mainiin vasta kun se on toteutettu definition of donen määrittelemällä tasolla (eli myös testattu)
 * Main push vaatii 1 tarkistajan
 * Kommentit monimutkaisiin funktioihin
 * Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
