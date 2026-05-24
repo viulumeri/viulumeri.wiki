@@ -33,7 +33,7 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 * Käytetään feature brancheja, pushataan dev-branchiin
 * Pushataan user story dev-branchiin vasta kun se on toteutettu definition of donen määrittelemällä tasolla (eli myös testattu)
 * Dev push vaatii 1 tarkistajan
-* Keskiviikkona dev-branch mergetään mainiin
+* Keskiviikkona dev-branch mergetään mainiin sitten, kun kaikki toimii
 * Kommentit monimutkaisiin funktioihin
 * Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
 * Pull Request muoto: saman tyylinen kuin commit (englanniksi)
