@@ -19,6 +19,9 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12
 ## Definiton of Done (DoD)
 * Testit tehtynä ja menee läpi
     - End-to-end -testit
+    - Integraatiotestit
+    - Yksikkötestit
+    - CI menee läpi
 * Hyväksymiskriteerit täytetty
 * Vaatimukset on analysoitu ja suunniteltu (määritelty)
 * Integroitu
