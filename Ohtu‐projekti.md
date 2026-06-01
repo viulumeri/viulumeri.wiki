@@ -44,7 +44,8 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 * Pull requestin otsikossa noudatetaan samaa muotoa kuin commit-viesteissä
 * Kun CI menee läpi ja Copilotin tekemät ehdotukset on käyty läpi, pyydetään katselmointia tiimiläisiltä
 * deviin mergeäminen vaatii, että yksi tiimiläinen on katselmoinut PR:n
-* Kun yksi tiimiläinen on hyväksynyt PR:n, sen voi mergetä deviin.
+* Kun yksi tiimiläinen on hyväksynyt PR:n, sen voi mergetä deviin
+* **Jos PR on odottanut katselmointia vähintään yhden arkipäivän, sen saa vapaasti katselmoida kuka vain tiimiläinen**
 
 # Pull requestien katselmoijat
 
