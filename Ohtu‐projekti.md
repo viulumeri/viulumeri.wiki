@@ -4,7 +4,7 @@
 ## Tapaamiset
 Maanantai ja Keskiviikko IRL: Klo 12.15
 
-**Torstai Asiakastapaaminen: Klo 12**
+**Seuraava asiakastapaaminen: 4.6. klo 10 tilassa A319**
 
 Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 
