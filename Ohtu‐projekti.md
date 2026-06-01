@@ -36,7 +36,7 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 * Käytetään feature brancheja, pushataan dev-branchiin
 * Keskiviikkona dev-branch mergetään mainiin sitten, kun kaikki toimii
 * Kommentit monimutkaisiin funktioihin
-* Commit muoto: iso alkukirjain, käskymuoto, englanniksi, ei pistettä loppuun, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
+* Commit muoto: iso alkukirjain, käskymuoto, englanniksi, ei pistettä loppuun, 50 merkkiä maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
 
 # Pull Request -käytänteet
 
