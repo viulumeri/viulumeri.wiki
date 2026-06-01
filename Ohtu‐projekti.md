@@ -39,9 +39,15 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 * Keskiviikkona dev-branch mergetään mainiin sitten, kun kaikki toimii
 * Kommentit monimutkaisiin funktioihin
 * Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
-* Pull Request muoto: saman tyylinen kuin commit (englanniksi)
 
-# Katselmoijat
+# Pull Request -käytänteet
+
+* User storysta tehdään PR dev-branchiin vasta, kun se on toteutettu DoD määrittelemällä tasolla
+* Pull requestin otsikossa noudatetaan samaa muotoa kuin commit-viesteissä
+* Kun CI menee läpi ja Copilotin tekemät ehdotukset on käyty läpi, pyydetään katselmointia tiimiläisiltä
+* Kun yksi tiimiläinen on hyväksynyt PR:n, sen voi mergetä deviin.
+
+# Pull requestien katselmoijat
 
 Vasemmalla sen nimi, kenen koodia katselmoidaan ja oikealla katselmoijien nimet, joista jompikumpi katselmoi. Suluissa käyttäjänimet Githubissa.
 
