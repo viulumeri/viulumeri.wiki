@@ -40,3 +40,15 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 * Kommentit monimutkaisiin funktioihin
 * Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
 * Pull Request muoto: saman tyylinen kuin commit (englanniksi)
+
+# Katselmoijat
+
+Vasemmalla sen nimi, kenen koodia katselmoidaan ja oikealla katselmoijien nimet, joista jompikumpi katselmoi. Suluissa käyttäjänimet Githubissa.
+
+* Kasperi (kasperikpnn): Tiina (tiinasor), Alex (aleveste)
+* Alex (aleveste): Tiina (tiinasor), Vili (veliblesku)
+* Alexander (alexalgrund): Kasperi (kasperikpnn), Alex (aleveste)
+* Bryn (Brynde): Alexander (alexalgrund), Kasperi (kasperikpnn)
+* Edvin (A5Beef): Vili (veliblesku), Bryn (Brynde)
+* Tiina (tiinasor): Edvin (A5Beef), Alexander (alexalgrund)
+* Vili (veliblesku): Edvin (A5Beef), Bryn (Brynde)
