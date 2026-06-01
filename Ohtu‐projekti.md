@@ -34,17 +34,16 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 * Nimet suurilla kirjaimilla, sanat yhdessä
 * Lint tulos yli 7
 * Käytetään feature brancheja, pushataan dev-branchiin
-* Pushataan user story dev-branchiin vasta kun se on toteutettu definition of donen määrittelemällä tasolla (eli myös testattu)
-* Dev push vaatii 1 tarkistajan
 * Keskiviikkona dev-branch mergetään mainiin sitten, kun kaikki toimii
 * Kommentit monimutkaisiin funktioihin
-* Commit muoto: iso alkukirjain, käskymuoto, englanniksi, 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
+* Commit muoto: iso alkukirjain, käskymuoto, englanniksi, ei pistettä loppuun 50 merkki maksimi, jos haluaa pidemmän, välirivi sitten "body" (jatketaan samanlaisella commit-tyylillä)
 
 # Pull Request -käytänteet
 
-* User storysta tehdään PR dev-branchiin vasta, kun se on toteutettu DoD määrittelemällä tasolla
+* User storysta tehdään PR dev-branchiin vasta, kun se on toteutettu DoD määrittelemällä tasolla (eli myös testattu)
 * Pull requestin otsikossa noudatetaan samaa muotoa kuin commit-viesteissä
 * Kun CI menee läpi ja Copilotin tekemät ehdotukset on käyty läpi, pyydetään katselmointia tiimiläisiltä
+* deviin mergeäminen vaatii, että yksi tiimiläinen on katselmoinut PR:n
 * Kun yksi tiimiläinen on hyväksynyt PR:n, sen voi mergetä deviin.
 
 # Pull requestien katselmoijat
