@@ -42,12 +42,15 @@ Tiistai ja Perjantai (Etä dailies, discord): Klo 12.15
 
 * User storysta tehdään PR dev-branchiin vasta, kun se on toteutettu DoD määrittelemällä tasolla (eli myös testattu)
 * Pull requestin otsikossa noudatetaan samaa muotoa kuin commit-viesteissä
-* Jos CI ei mene läpi, tarkistukset voi ajaa yksitellen paikallisesti seuraavilla komennoilla:
-  * Healthcheck rootissa: `npm run healthcheck`
-  * Testit serverissä: `npm run test`
-  * Lint serverissä: `npm run lint`
-  * Lint clientissa: `npm run lint`
-  * Testit e2e-kansiossa: `npm run test`
+* Jos CI ei mene läpi
+  * Tarkistukset voi ajaa lokaalisti:
+    * Projektin rootissa: `npm run check:all`
+  * Tai yksitellen paikallisesti seuraavilla komennoilla:
+    * Healthcheck rootissa: `npm run healthcheck`
+    * Testit serverissä: `npm run test`
+    * Lint serverissä: `npm run lint`
+    * Lint clientissa: `npm run lint`
+    * Testit e2e-kansiossa: `npm run test`
 * Kun CI menee läpi ja Copilotin tekemät ehdotukset on käyty läpi, pyydetään katselmointia tiimiläisiltä
 * deviin mergeäminen vaatii, että yksi tiimiläinen on katselmoinut PR:n
 * Kun yksi tiimiläinen on hyväksynyt PR:n, sen voi mergetä deviin
