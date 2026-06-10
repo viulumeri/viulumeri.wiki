@@ -13,13 +13,13 @@ npm install
 cp server/.env-example server/.env
 ```
 
-Avaa kolme terminaalia (edelleen projektin juuressa kaikki).
+Avaa kolme terminaalia (edelleen projektin juuressa kaikki):
+- MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose down`.
+- Serveri käynnistyy komennolla `npm run dev --workspace=server`.
+- Client käynnistyy komennolla `npm run dev --workspace=client`.
 
-MongoDB käynnistyy komennolla `docker compose up -d` ja sammuu `docker compose down`.
-
-Serveri käynnistyy komennolla `npm run dev --workspace=server`.
-
-Client käynnistyy komennolla `npm run dev --workspace=client`.
+Tai yhdellä komennolla:
+- `npm run dev`
 
 
 ## Tietokannan nollaus
