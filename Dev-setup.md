@@ -21,7 +21,7 @@ Dev ympäristön voi pystyttää yhdellä komennolla `npm run dev`
 
 Tämä käynnistää tietokannan, serverin ja clientin Docker-containereissa.
 
-Docker desktop tai compose täytyy olla asennettuna.
+Docker desktop tai compose täytyy olla asennettuna/päällä
 
 
 
@@ -53,8 +53,9 @@ Aja juuressa `npm run healthcheck`, sen pitäisi huomata TS-errorit. (Tämä voi
 ### `npm run help`
 Näyttää saatavilla olevat komennot
 
-### `npm check:all`
-Ajaa kaikki testit (e2e, integraatio, yksikkö), lintit ja healthcheckin.
+### `npm run check:all`
+Ajaa healthcheckin, lintit, palvelimen yksikkö- ja integraatiotestit sekä E2E-testit.
+Huom. Windowsilla palvelimen yksikkö- ja integraatiotestit voivat epäonnistua, vaikka Docker-kontit olisivat käynnissä. Tämä johtuu siitä, että Node-testit suoritetaan omalla koneella paikallisen `npm`:n kautta. Osa testikomennoista käyttää Unix-tyylisiä ympäristömuuttujia, jotka eivät aina toimi suoraan Windowsin komentoriveillä.
 
 ### MongoDB compass
 Voi tutkailla lokaalin tietokannan sisältöä kivemmalla UI:lla.
