@@ -60,5 +60,16 @@ Huom. Windowsilla palvelimen yksikkö- ja integraatiotestit voivat epäonnistua,
 ### MongoDB compass
 Voi tutkailla lokaalin tietokannan sisältöä kivemmalla UI:lla.
 
-### PWA testaus, build simulating... (draft)
-npm run build --> npm run preview.
+### Client komennot
+#### `npm run build`
+Käytä ennen käyttöönottoa tai kun haluat testata vain tuotantoversiossa näkyvää toimintaa. Komento suorittaa TypeScript-tarkistukset ja luo tuotantoversion tiedostot `dist/`-kansioon. 
+
+#### `npm run preview`
+Käytä komennon `npm run build` jälkeen, kun haluat ajaa rakennettua sovellusta paikallisesti. Tämä on hyödyllistä tuotantoversion toiminnan tarkistamiseen, erityisesti PWA-ominaisuuksien kuten service workerien, offline-välimuistin, sovelluksen asennuskehotteen sekä manifestin ja ikonien testaamiseen.
+
+### Server komennot
+#### `npm run build`
+Käytä ennen käyttöönottoa tai kun haluat tarkistaa, että backendin TypeScript-koodi kääntyy oikein. Komento kääntää TypeScript-tiedostot JavaScriptiksi yleensä `dist/`-kansioon.
+
+#### `npm start`
+Käytä komennon `npm run build` jälkeen, kun haluat ajaa käännettyä backendia. Tämä vastaa enemmän tuotantoympäristöä kuin `npm run dev`.
