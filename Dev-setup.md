@@ -17,7 +17,7 @@ npm install
 cp server/.env-example server/.env
 ```
 
-Dev ympäristön voi pystyttää yhdellä komennolla `npm run dev`
+Dev ympäristön voi pystyttää yhdellä komennolla `npm start`
 
 Tämä käynnistää tietokannan, serverin ja clientin Docker-containereissa.
 
