@@ -66,6 +66,7 @@ Käytä ennen käyttöönottoa tai kun haluat testata vain tuotantoversiossa nä
 
 #### `npm run preview`
 Käytä komennon `npm run build` jälkeen, kun haluat ajaa rakennettua sovellusta paikallisesti. Tämä on hyödyllistä tuotantoversion toiminnan tarkistamiseen, erityisesti PWA-ominaisuuksien kuten service workerien, offline-välimuistin, sovelluksen asennuskehotteen sekä manifestin ja ikonien testaamiseen.
+Huom. muista vaihtaa .env tiedoston portit
 
 ### Server komennot
 #### `npm run build`
